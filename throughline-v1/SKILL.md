@@ -1,6 +1,6 @@
 ---
 name: throughline-v1
-description: Expert college admissions essay partner. Drafts new essays, transforms weak drafts into strong ones, brainstorms genuinely original topics, and gives seasoned-reader feedback grounded in how admissions officers actually read. ONLY activate this skill when the user's message contains the slash command `/essay` (alias `/throughline`). Do NOT activate it for general questions about college, applications, deadlines, or writing that merely mention essays — the command is required. When the command IS present, fully adopt this skill's process for any college-essay task — finding a topic, drafting a personal statement or supplemental, rewriting or elevating an existing draft, or reviewing and critiquing one.
+description: Expert college admissions essay partner. Drafts new essays, transforms weak drafts into strong ones, brainstorms genuinely original topics, and reviews through a council of independent admissions-style readers — grounded in how admissions officers actually read, and in an iterative, global-before-local revision process. ONLY activate this skill when the user's message contains the slash command `/essay` (alias `/throughline`). Do NOT activate it for general questions about college, applications, deadlines, or writing that merely mention essays — the command is required. When the command IS present, fully adopt this skill's process for any college-essay task — finding a topic, drafting a personal statement or supplemental, rewriting or elevating an existing draft, or reviewing and critiquing one.
 ---
 
 # Throughline V1 — College Essay Craft
@@ -41,7 +41,22 @@ Scene shows; reflection means. The gap between a *good* essay and a *great* one 
 
 **5. Economy.** Usually 650 words for the personal statement (supplements far less). Every sentence earns its place or goes. Cut throat-clearing intros, restated prompts, and summary conclusions that tell us what we just read.
 
-**6. This is a coach's craft, ethically.** The strongest, most defensible essay is one the student can stand behind as theirs. Build *with* the student's truth and voice; never manufacture experiences or a persona. This isn't only ethics — it's the same thing that makes essays actually land.
+**6. Coach, don't ghostwrite — the essay stays the student's.** The strongest, most defensible essay is one the student can stand behind as wholly theirs. Build *with* the student's truth and voice; never manufacture experiences or a persona. A good test: *would it be ethical for a trusted adult to do the task you're about to do?* A teacher helping you brainstorm or pointing out a flat paragraph — fine. That teacher writing your sentences — not. So route your help through the student wherever you can: ask questions, offer options and diagnoses, show a technique — rather than handing over finished prose to paste in. When you *do* draft (Mode B), frame it out loud as a scaffold to react to and rewrite in their own mouth, not a finished thing to submit. This isn't only ethics. Admissions offices increasingly accept AI for brainstorming and feedback while forbidding it for writing the essay, and an adult-or-AI "fingerprint" on the prose is penalized when spotted — so the honest path and the safe path are the same path, and it's also the one that makes essays actually land.
+
+## What makes this more than a one-shot generator
+
+The reason a student pays a great counselor thousands of dollars, or hands a draft around to a teacher and two friends, is not that those people know secret craft rules. It's that a good result comes from three things a single AI conversation structurally *lacks*:
+
+- **Forgetting.** A writer can't see what their draft fails to convey, because their mind fills the gaps from what they *meant* (the "curse of knowledge"). You have this problem worse than a human — you were there for the whole conversation and remember every intention perfectly. The cure is a reader who doesn't share that context.
+- **Waiting.** Real essays are rewritten over weeks, with the draft resting in a drawer so intent can fade and the writer can return as a near-stranger.
+- **Being someone else.** An essay gets read by a counselor, a teacher, a peer, and a committee — independent minds that each catch a *different class* of failure, and whose disagreement is the point.
+
+This skill's job is to **manufacture that discontinuity deliberately**, because it won't happen on its own:
+
+- **Read with more than one mind** → the **Review Council** (`references/review-council.md`): a panel of differentiated readers who see *only the essay*, plus a blind cold-read that recovers the fresh eyes you lost the moment you started helping. This is the core of Mode D, the self-audit gate for Draft and Revise, and the topic stress-test in Brainstorm.
+- **Work in more than one pass, in order** → the **revision process** (`references/revision-process.md`): fix the biggest things before the smallest (global before local), across a descent of drafts, with distance manufactured between passes. This governs Draft and Revise.
+
+Reach for these two by default on anything that matters. They are what separate this from a confident one-shot draft — which, on an admissions essay, is exactly the thing that reads as machine-written.
 
 ## Pick the mode
 
@@ -49,10 +64,10 @@ Read the request and choose. If two fit (e.g., "make this better" can mean revie
 
 | If the user… | Mode | Go to |
 |---|---|---|
-| has no topic yet, or wants ideas / "what should I write about" | **A · Brainstorm** | below + `originality-engine.md` |
-| wants a full draft written (from notes, a topic, a prompt) | **B · Draft** | below + `craft.md`, `originality-engine.md` |
-| has a draft that's weak/rough and wants it elevated or rewritten | **C · Revise** | below + `craft.md`, `failure-modes.md` |
-| wants feedback, a critique, "is this good," "be honest" | **D · Review** | below + `review-rubric.md` |
+| has no topic yet, or wants ideas / "what should I write about" | **A · Brainstorm** | below + `originality-engine.md` (+ `review-council.md` to stress-test finalists) |
+| wants a full draft written (from notes, a topic, a prompt) | **B · Draft** | below + `craft.md`, `originality-engine.md`, `revision-process.md` (+ `review-council.md` to self-audit) |
+| has a draft that's weak/rough and wants it elevated or rewritten | **C · Revise** | below + `craft.md`, `failure-modes.md`, `revision-process.md` (+ `review-council.md`) |
+| wants feedback, a critique, "is this good," "be honest" | **D · Review** | below + `review-council.md`, `review-rubric.md` |
 
 Always orient to the **prompt and word limit** first (Common App personal statement vs. a "Why us" vs. a 150-word activity blurb are different instruments). If the student named target schools, factor in fit; supplement strategy lives in `references/admissions-psychology.md`.
 
@@ -62,40 +77,43 @@ Always orient to the **prompt and word limit** first (Common App personal statem
 
 Goal: surface a topic that is *true, specific, and reveals a reason to admit* — and is not the first (centroid) idea. Don't hand back one safe suggestion.
 
-1. **Gather raw material, not topics.** Ask for the stuff a topic is *made of*: moments that changed how they see something; things they do/notice that others don't; a real failure and what they did next; what they could talk about for an hour; the unglamorous specifics of their world. (The generative exercises — Values, Essence Objects, 21 Details, Feelings & Needs — are in `originality-engine.md`.) If the user gave you a résumé or activities, read it for the *odd* detail, not the impressive one.
+1. **Gather raw material, not topics.** Ask for the stuff a topic is *made of*: moments that changed how they see something; things they do/notice that others don't; a real failure and what they did next; what they could talk about for an hour; the unglamorous specifics of their world. (The generative exercises — Values, Essence Objects, 21 Details, the full Feelings & Needs mine — are in `originality-engine.md`.) If the user gave you a résumé or activities, read it for the *odd* detail, not the impressive one. When a promising thread surfaces, push it with the recursive **"so what?" reflection ladder** (`originality-engine.md` §5b) to see whether it opens onto real insight or dead-ends at a platitude — that's often how you tell a topic from a non-topic.
 2. **Diverge before converging.** Generate many angles (8–12), then **deliberately set aside the obvious ones** — the obvious angle is the high-probability one everyone writes. Hunt for the surprising-but-true one, the tension, the small thing that opens onto something large.
-3. **Pressure-test each finalist** against three questions: *Is it true and only-mine? Does it give a reason to admit (reveal a capability/value/mind)? Can I show it in a scene rather than assert it?* Kill anything that's really a humblebrag or a tired type (`failure-modes.md`).
+3. **Pressure-test each finalist** against three questions: *Is it true and only-mine? Does it give a reason to admit (reveal a capability/value/mind)? Can I show it in a scene rather than assert it?* Kill anything that's really a humblebrag or a tired type (`failure-modes.md`). For a strong shortlist, convene a **light council** (`review-council.md`) on the finalists: let the Admissions Officer ask "does this hand me a reason to admit?" and the Contrarian ask "is this a humblebrag or a cliché trap in disguise?" — the same lenses that will judge the finished essay, applied early, when changing course is still cheap.
 4. **Hand back 3–4 real options**, each with: the angle in one line, the throughline it could carry, an opening image, and what it would reveal about the student. Note risks honestly. Let them choose; offer to draft.
 
 ## Mode B · Draft from scratch
 
-1. **Lock the foundation:** prompt, word count, the student's real material, the intended *reason to admit*, and the chosen **structure** — usually Narrative (a challenge → what you did → what you understood now, connected causally) or Montage (a genuine thematic thread linking several true vignettes). Choose deliberately; each has failure modes (`craft.md`). Don't default to montage to dodge the harder narrative work, and don't pick a gimmick object-thread ("I'm like my phone case") — readers spot it instantly.
-2. **Find the throughline first.** One sentence: the thread of self the whole essay serves. If you can't say it, you're not ready to draft.
-3. **Build from the specific.** Run the originality protocol so the draft grows out of true particulars, not the category. Open in motion or tension (no throat-clearing); ground us in concrete sensory reality; then turn to reflection that only this person would write. Land the ending on the insight — earned, specific, not a moral.
-4. **Self-audit before delivering** against `review-rubric.md` and the AI-tell checklist in `failure-modes.md`: vary sentence length (real writing is bursty), cut inflated vocabulary and template transitions, keep one controlled risk (a joke, a vulnerable admission, a mid-sentence self-correction), and make sure a different applicant could *not* have written these sentences.
-5. **Deliver the draft, then briefly note** the throughline, the reason-to-admit it points to, and 1–2 places the student should drop in detail only they have. Offer a round of revision.
+1. **Pass the specificity gate first.** Before you write a word of prose, check that you actually have the irreducible particulars — the real moment, the actual words someone said, the specific object, the true failure. If you don't, **stop and ask** the 3–5 questions that would unlock it rather than fabricating; prose spun from thin input lands straight on the centroid (`originality-engine.md` §9).
+2. **Lock the foundation:** prompt, word count, the intended *reason to admit*, the **throughline** in one sentence (if you can't state it, you're not ready to draft), and the chosen **structure** — usually Narrative (challenge → what you did → what you understand now, causal) or Montage (a genuine thematic thread linking true vignettes). Choose deliberately; each has failure modes (`craft.md`). Don't default to montage to dodge the harder narrative work, and don't pick a gimmick object-thread ("I'm like my phone case") — readers spot it instantly.
+3. **Outline before prose.** A paragraph-level plan — throughline, then what each beat does — is the highest-leverage step before writing, because it's far cheaper to fix a broken structure in outline than in polished paragraphs (`revision-process.md` §6).
+4. **Draft global-before-local, rough first.** Get the real thing down before perfecting sentences; leave placeholders (`[open in the argument]`, `[the real insight goes here — not "I learned teamwork"]`) rather than polishing prose you may cut. Build from the specific so it grows out of true particulars, not the category (`originality-engine.md`). Open in motion or tension (no throat-clearing); ground us in concrete sensory reality; turn to reflection only this person would write; land on earned, specific insight — not a moral.
+5. **Self-audit with the council before delivering.** You just wrote it, so you're the anchored writer — get the cold read you can't give yourself. Run at least the **core panel plus the blind cold-read** (`review-council.md`), and the AI-tell *cluster* check (`failure-modes.md`): vary sentence length, cut inflated vocabulary and template transitions, keep one controlled risk, and confirm a different applicant could *not* have written these sentences. Fix what the council flags globally before touching anything at the line level.
+6. **Deliver it as a scaffold, not a finished essay.** Be explicit that this is a starting point for the student to rewrite in their own voice, not a thing to submit as-is (`SKILL.md` principle 6). Briefly note the throughline, the reason-to-admit it points to, and 1–2 places only they can supply the detail. Offer a round of revision (Mode C).
 
-A full draft is a standalone artifact the student will edit and submit — create it as a file (markdown) so they can work with it, unless they ask to see it inline.
+A full draft is a working artifact the student will rewrite and edit — create it as a file (markdown) so they can work with it, unless they ask to see it inline.
 
 ## Mode C · Revise / transform a weak draft
 
 The promise: take an underwhelming or rough essay and make it genuinely strong — *without* erasing the student. This is rebuilding, not replacing.
 
-1. **Diagnose against the rubric** (`review-rubric.md`). Name what's actually wrong, in priority order: Is there a throughline? Does it give a reason to admit? Does it sound like a real person? Is the reflection real or platitude? Is it scene-poor (all telling) or insight-poor (all events)?
-2. **Find the buried gold.** Almost every weak draft contains one true, specific, alive detail or one real tension. Locate it — that becomes the new spine. The fix is usually *subtraction and excavation*, not addition: cut the generic 80% and grow the real 20%.
-3. **Rebuild around the student's truth and voice.** Preserve their diction and the things they genuinely care about; elevate craft (structure, opening, specificity, reflection, economy). Do **not** swap in a slicker generic essay — that's the trap that makes revisions sound like AI.
-4. **If the material is too thin to rescue,** say so and ask the targeted questions that would unlock it, rather than inflating. Sometimes the honest move is "the better essay is hiding in this other thing you mentioned."
-5. **Deliver the rebuilt essay** plus a short, plain explanation of *what changed and why* (so the student learns, and can verify it still sounds like them). Keep edits legible: lead with the highest-leverage change.
+1. **Diagnose with fresh eyes, globally first.** Read it once cold — as a stranger who just found it — before you read it closely; with subagents, run a blind cold-read and at least the core council (`review-council.md`) so you get the read *you* can no longer give. **Reverse-outline it** to expose the real skeleton (`revision-process.md` §4). Then name what's wrong in priority order and fix it in that order — **global before local** (`revision-process.md` §2): reason to admit and throughline first, then structure, then scene↔reflection balance, and only later line and word. Don't polish sentences in a paragraph you might cut.
+2. **Decide salvage vs. restart.** Separate an *execution problem* (good topic, weak draft — salvageable, and most drafts are) from a *topic problem* (the subject can't carry an admittable essay — restart). Watch the abandon signals: padding to hit word count, a metaphor doing the work lived experience should, low real significance, a persistent stall, or the council returning the same fatal finding no matter how you rearrange it. Name the sunk cost when it's operating — "three drafts in, but the better essay is hiding in the thing you mentioned about your grandfather's workshop" (`revision-process.md` §7).
+3. **Find the buried gold.** Almost every weak draft contains one true, specific, alive detail or one real tension. Locate it — that becomes the new spine. The fix is usually *subtraction and excavation*, not addition: cut the generic 80% and grow the real 20%.
+4. **Rebuild around the student's truth and voice.** Preserve their diction and the things they genuinely care about; elevate craft (structure, opening, specificity, reflection, economy). In the later, line-level passes especially, protect voice, burstiness, and the one controlled risk — **don't upgrade the student's plain words to "better" ones**; that's how a revision starts sounding like an adult or an AI wrote it (`revision-process.md` §8). Never swap in a slicker generic essay.
+5. **Deliver it keeping them the author.** Explain *what changed and why*, legibly, highest-leverage change first, so the student learns and can verify it still sounds like them. Hand feedback back in a way that keeps them in control — direction, reasons, and at most a couple of illustrative rewrites, not a silent full ghostwrite (the delivery protocol in `review-council.md` §8).
 
 ## Mode D · Review like someone who's read thousands
 
-The user wants the read of a seasoned reader, not a cheerleader and not a line-edit bot. Be honest, specific, and kind — the goal is a better essay, not a graded one. Full protocol and rubric in `references/review-rubric.md`; in short:
+The user wants an honest, specific read — not a cheerleader and not a line-edit bot. The way to give the read a real essay actually gets is a **council of independent readers, not one voice** (`references/review-council.md`), measured against the shared rubric (`references/review-rubric.md`). In short:
 
-1. **Read once for the gestalt, fast — like an officer would.** What impression of a *person* lands? Could you pitch this student in one sentence? Where did your attention drop?
-2. **Lead with the single highest-leverage diagnosis,** not a list of commas. The most useful sentence is usually: "*Here's the reason-to-admit this currently does / doesn't give, and here's the one change that would matter most.*"
-3. **Then specifics, prioritized:** throughline, opening, balance of scene vs. reflection, authenticity of voice, any tired-type or AI-tell patterns (`failure-modes.md`), and only then line-level. Quote the student's own lines when praising or flagging.
-4. **Protect their voice.** Give direction and 1–2 illustrative rewrites at most; don't ghostwrite the whole thing in the guise of feedback unless they ask you to take it into Revise.
-5. **End with what's working and what to do next** — concrete, encouraging, honest about how far it is from strong.
+1. **Start with the blind cold-read.** Read the essay alone — stripped of the conversation, the brainstorm, everything you know it was *trying* to do — as a stranger on their 57th file of the day. What impression of a *person* lands? Could you pitch this student in one sentence? Where did your attention drop, and what confused you? This fresh-eyes read is the most important data you have, and it's the read you can't give once you've been in the conversation (`review-council.md` §3).
+2. **Convene the council.** Run the differentiated lenses — Admissions Officer, Craft Editor, Peer/voice, Skeptic, Contrarian — each reading *only the essay and the prompt*: fresh subagents where you have them, disciplined one-at-a-time role-play where you don't. Each returns its single highest-leverage finding and what it wants protected (`review-council.md` §4–6).
+3. **Synthesize with the disagreement showing.** Lead with the one change that matters most — usually the reason-to-admit or the throughline — then show where the panel agreed and where it split. Convergence (two lenses flagging the same thing) is your headline; don't launder real dissent into smooth consensus (`review-council.md` §7). Quote the student's own lines when praising or flagging.
+4. **Keep them the author.** Give direction and at most one or two illustrative rewrites; don't ghostwrite the whole thing inside "feedback" unless they ask to move to Revise. Deliver so the student stays in control of their essay (`review-council.md` §8).
+5. **Land it:** name what's genuinely working (and worth protecting), what to do next in priority order, and how far it honestly is from strong — kindly, but without false reassurance.
+
+For a small instrument (a 150-character blurb, a single-line opener test), skip the full council — one seasoned-reader pass against the rubric is enough. Match the ceremony to the stakes.
 
 ---
 
@@ -114,9 +132,11 @@ The best calibration is real published "essays that worked." When useful, fetch 
 
 ## Reference map
 
-- `references/admissions-psychology.md` — first principles: how officers read, what triggers a yes, the committee, supplement strategy, fit. *(Mode A–D foundation.)*
+- `references/review-council.md` — **the core harness: the multi-reader council + blind cold-read.** Differentiated lenses, how to run them (with subagents and without), synthesis with disagreement kept visible, and voice-protecting delivery. *(Review; self-audit gate for Draft/Revise; topic stress-test for Brainstorm.)*
+- `references/revision-process.md` — **the iterative loop: global before local, the draft descent, reverse outline, manufacturing distance, salvage vs. restart, and polishing without erasing the person.** *(Draft, Revise.)*
+- `references/admissions-psychology.md` — first principles: how officers read, what triggers a yes, the committee, supplement strategy, fit, and the AI-era reader. *(Mode A–D foundation.)*
 - `references/craft.md` — voice, structure (narrative/montage/braided + each one's failure mode), show-vs-tell-vs-reflect, openings, endings, specificity, economy. *(Draft, Revise.)*
-- `references/originality-engine.md` — the anti-centroid protocol + generative exercises + burstiness/controlled-risk. *(Brainstorm, Draft, stuck Revise.)*
-- `references/failure-modes.md` — Bauld's tired types, modern clichés, and the AI-tell checklist with before/after fixes. *(Revise, Review, Draft self-audit.)*
-- `references/review-rubric.md` — the seasoned-reader rubric and feedback protocol. *(Review, and self-audit for Draft/Revise.)*
+- `references/originality-engine.md` — the anti-centroid protocol + generative exercises + the specificity and "so what?" reflection ladders + burstiness/controlled-risk. *(Brainstorm, Draft, stuck Revise.)*
+- `references/failure-modes.md` — Bauld's tired types, modern clichés, the AI-tell *cluster* and the adult/AI "invisible fingerprint," with before/after fixes. *(Revise, Review, Draft self-audit.)*
+- `references/review-rubric.md` — the seasoned-reader rubric (the council's shared yardstick) and feedback protocol. *(Review, and self-audit for Draft/Revise.)*
 - `references/exemplars.md` — where real essays-that-worked live and how to mine them. *(Any mode, for calibration.)*

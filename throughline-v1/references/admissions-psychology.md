@@ -12,6 +12,7 @@ This is the foundation under every mode. Most essay advice is downstream of thes
 7. Topic novelty: aim for 7–8, not 10
 8. Fit, and supplement strategy
 9. The cohesive application
+10. The AI-era reader
 
 ---
 
@@ -87,3 +88,10 @@ Each supplement is a different instrument — orient to its prompt and length be
 ## 9. The cohesive application
 
 The essay doesn't stand alone; it's one instrument in an ensemble. The strongest applications cohere into a clear story across activities, recommendations, and essays — the officer should be able to pick up consistent themes and strengths. When you know the rest of the file, make the essay *complement* it (reveal what the résumé can't), not repeat it. The essay's highest use is to supply the texture and motive behind the facts listed elsewhere.
+
+## 10. The AI-era reader
+
+The officer reading in 2024 and after brings a new reflex: a sizable share of essays are now partly or wholly machine-written, and readers have gotten fast at sensing it. Two facts shape how this should change your work:
+
+- **AI-sounding prose is now actively penalized, not neutral.** Surveys of admissions officers find most view generative-AI in essays unfavorably, and the flat, over-correct, buzzword-heavy voice is precisely what triggers suspicion (and, fairly or not, a lower read). The essay's authenticity is now part of what's being judged. This raises the stakes on everything in `originality-engine.md` and `failure-modes.md`: real voice isn't just *better*, it's *protective*.
+- **The line offices actually draw is about drafting, not thinking.** Where policies exist, officers are far more accepting of using AI to *brainstorm* and to *get feedback* than to *write the essay* — many now explicitly forbid the last one. That maps exactly onto the ethical stance this skill takes (coach, don't ghostwrite — see `SKILL.md`): helping a student find and sharpen their own material and voice is squarely inside the lines; generating a finished essay for them to submit is outside them, and increasingly detectable besides. Detectors themselves are unreliable and being abandoned by some schools, so the point is not to beat a tool — it's that the honest process and the safe process are the same process.

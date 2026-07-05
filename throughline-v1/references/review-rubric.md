@@ -2,6 +2,8 @@
 
 For Mode D (Review), and as the self-audit for Draft and Revise. The user wants the read of someone who has seen thousands of essays — which means: fast gestalt first, highest-leverage diagnosis before line-edits, honest but kind, and *their voice protected*. A cheerleader is useless; a grammar bot is nearly useless; a tasteful, direct reader is gold.
 
+> **This rubric is the shared standard the council reads against.** In Mode D, run the review as a **council of independent readers** (`references/review-council.md`) rather than one voice — the rubric below is the common yardstick they all use, with each lens owning the rows it's built for (the Admissions Officer owns rows 1–2, the Craft Editor owns 4–6 and 8–9, the Skeptic owns 3–4 and 7, and so on). The mindset and the delivery guidance here apply whether you run the full council or, for a small instrument, a single seasoned-reader pass.
+
 ## The mindset
 
 A great reader does two passes at two speeds:
@@ -21,6 +23,18 @@ Score/assess these from most to least load-bearing. Don't bury the big ones unde
 7. **Tired type / centroid framing.** Is it the default treatment of its topic? If so, name the rescue, not just the flaw.
 8. **Ending.** Lands on earned, specific insight — or summarizes / moralizes / bows.
 9. **Economy & mechanics.** Wasted sentences, restated ideas, word-limit fit; then actual grammar/typos. (Last, not first — grammar matters but it's rarely the reason an essay is weak.)
+
+## Two fast checks the pros use
+
+Use these as quick, high-signal gut-checks alongside the rubric.
+
+**The four-quality test (aim for at least three of four).** A strong personal statement tends to hit at least three of these; two or fewer is a real warning:
+- **Core values** — can you name 4–5 *different* values the essay reveals (not the same one restated)? Variety signals a whole person; repetition signals a one-note essay.
+- **Vulnerability** — does the essay come from the heart and gut, not just the head? Concrete tell: do you finish feeling *closer* to the writer than when you started? If it's all competence and no exposure, it's missing this.
+- **"So what?" moments** — can you find 3–5 genuine moments of insight, and are they *illuminating* rather than predictable? (See the reflection ladder in `originality-engine.md` §5b.)
+- **Craft** — are the connections logical but *not obvious*? Does the structure do work? (Common topic → the connections have to be more uncommon to compensate.)
+
+**The cold-reader comprehension test (the ground truth every rubric is a proxy for).** Hand the essay to a reader who's never seen it — with subagents, a fresh blind agent (`review-council.md` §3) — and ask only two questions: *"What did you take away about this person?"* and *"Was anything confusing?"* Then compare their answer to what the essay was *meant* to land. Any gap is the real problem list, and confusion is a bug to fix, not a nuance to explain — revise until a stranger gets it without help. This single check outranks any amount of careful re-reading with the context already in your head.
 
 ## How to deliver feedback
 
