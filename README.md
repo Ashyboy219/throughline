@@ -9,6 +9,14 @@ Once installed, you activate it with a slash command — `/essay` or `/throughli
 - **Revise** — take a weak or rough draft and rebuild it without erasing your voice
 - **Review** — an honest, specific read like a seasoned admissions reader would give
 
+### What makes it different from a one-shot generator
+
+A great essay never comes from one person writing once. It comes from three things a single AI conversation can't do on its own — **forgetting** (a reader who doesn't already know what you *meant*), **waiting** (rewriting over many drafts with distance between them), and **being someone else** (a counselor, a teacher, a peer, and a committee each catching a different kind of flaw). Throughline manufactures those deliberately:
+
+- **A review council, not one voice.** Instead of a single critique, it convenes a panel of independent readers — a tired admissions officer, a craft editor, a peer who knows your voice, a skeptical cold reader, and a devil's advocate — each reading *only the essay* (as fresh subagents where the tooling allows), then surfaces where they agree and where they disagree. Independent, blind reads are how it recovers the fresh eyes a model loses the moment it starts helping you.
+- **An iterative process, not a single pass.** It fixes the biggest things before the smallest (structure before sentences), works across a descent of drafts, and manufactures the "distance" a human gets by leaving a draft in a drawer.
+- **It coaches; it doesn't ghostwrite.** It builds from *your* real material and protects *your* voice — which is both the ethical line most admissions offices now draw and the thing that keeps an essay from reading as machine-written.
+
 ## What's in this repo
 
 ```

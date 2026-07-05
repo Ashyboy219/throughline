@@ -6,7 +6,7 @@ Use in Draft self-audit, Revise diagnosis, and Review. Two families: *content* c
 1. Bauld's tired types (and how to make a "tired" topic fresh)
 2. Modern content clichés
 3. The structural humblebrag
-4. The AI-tell checklist
+4. The AI-tell checklist (+ the "invisible fingerprint"; and why not to write for detectors)
 5. The diction blacklist
 6. Reframing, not banning
 
@@ -52,8 +52,13 @@ A whole category of essays whose actual content is "look how impressive I am," d
 
 These are the textures that make human readers and detectors flag an essay as machine-written. Run this on every draft (yours included) and on any essay under Review.
 
-- [ ] **Uniform sentence length / low burstiness** — every sentence 15–25 words. *The single loudest tell.* Fix: break the pattern with short blunt sentences and a couple of long winding ones.
-- [ ] **Flawless, frictionless correctness everywhere** — no rough edges, no fragments, no quirks. Past a point this reads as *less* human. Keep deliberate, controlled imperfection.
+**Read the cluster, not the isolated box.** Any one of these can appear in genuine human writing — a single em-dash, one tricolon, a formal word. What convicts an essay is the *density*: three or four of these arriving together (say, low burstiness + over-formal register + buzzword pile-up). Seasoned readers pattern-match on the cluster. So don't gut a real sentence over one tell; do act when they stack.
+
+- [ ] **Uniform sentence length / low burstiness** — most sentences 15–25 words. *The single loudest tell, and a measurable one.* Fix: break the pattern with short blunt sentences and a couple of long winding ones.
+- [ ] **The "not X, but Y" antithesis** — "It wasn't about winning; it was about the people." "Not a setback, but a beginning." Explicit-negation contrast is the construction current models reach for most. One is fine; a pattern of them is a confession.
+- [ ] **Rule of three / rhetorical tricolon** — ideas forced into groups of three to sound complete ("curiosity, courage, and compassion"). Three is the statistical default; break it or make it two, or four.
+- [ ] **Stakes inflation at the end** — a small, true experience wrapped in a grand world-historical bow ("and that is how I learned to change the world"). Hollow uplift reads as machine-generated closure.
+- [ ] **Flawless, frictionless correctness everywhere** — no rough edges, no fragments, no quirks; suspiciously zero errors. Past a point this reads as *less* human. Keep deliberate, controlled imperfection.
 - [ ] **Inflated vocabulary** — see blacklist §5.
 - [ ] **Template transitions** — "Moreover," "Furthermore," "In conclusion," "This experience taught me that…".
 - [ ] **Generic life lessons** — "I learned the value of hard work / perseverance / teamwork." Replace with the *particular* realization.
@@ -66,7 +71,19 @@ These are the textures that make human readers and detectors flag an essay as ma
 - [ ] **Forced identity keywords** — traits announced and repeated rather than shown ("As a [identity] who [trait]…"). This is the keyword-stuffing backfire (`originality-engine.md` §2).
 - [ ] **Mechanically answers the prompt** with no personal interpretation — correct and lifeless.
 
-Any box checked = revise toward specificity, reflection, and voice. **Do not** "fix" by adding more adjectives or more identity labels; that deepens the problem.
+Any cluster of these = revise toward specificity, reflection, and voice. **Do not** "fix" by adding more adjectives or more identity labels; that deepens the problem.
+
+### The "invisible fingerprint" — the adult (and AI) hand
+There is a second, related failure that officers watch for: prose that reads like it was written or heavily edited by someone who isn't a 17-year-old. An AI is the ultimate source of this fingerprint, and so is an over-involved parent or consultant — the tells overlap. Watch for:
+- **Diction too sophisticated for the rest of the file** — a vocabulary and syntax that don't match how this student writes elsewhere. (The classic catch: one fancy word used slightly wrong, or a word the student would never say aloud.)
+- **Business / adult register** — "next steps," "leverage," "in terms of," "myriad opportunities," resume-speak.
+- **Third-person distancing and over-explanation** — narrating the self from the outside, spelling out every feeling instead of trusting the scene.
+- **Polish that contradicts teenage writing** — perfectly balanced, uniformly correct, no verbal fingerprints, no idiosyncratic rhythm.
+
+The fix is never to add more polish. It's to route the essay back through the student's own voice (read-aloud test) and protect their diction. The Peer lens in `review-council.md` exists largely to catch this.
+
+### A note on detectors — write true, not to beat the machine
+Do not optimize an essay to fool AI detectors. They are unreliable (high false-positive rates, biased against non-native English writers), and several universities have *stopped using them* for exactly that reason; the Common App treats AI-generated content as fraud regardless. The point of everything above is not to game a classifier — it's that the same qualities that read as machine-written to a *tool* read as hollow to a *human officer*. Chase truth, specificity, and real voice; that satisfies both, and it's the only target that's honest.
 
 ## 5. The diction blacklist
 
