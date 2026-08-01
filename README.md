@@ -56,6 +56,20 @@ To rebuild the package after editing:
 rm -f throughline-v1.skill && zip -rq throughline-v1.skill throughline-v1 -x ".*" -x "**/.DS_Store"
 ```
 
+### Point a workspace at this folder
+
+If your client asks for a project or folder rather than a skill file, add this
+repo directly. A copy of the skill lives at `.claude/skills/throughline-v1/`, which
+is the standard project-scoped location, and `student-file.md` and `drafts/` are
+already here.
+
+That copy is gitignored so `throughline-v1/` stays the single source of truth.
+Re-sync it after editing the skill:
+
+```bash
+rm -rf .claude/skills/throughline-v1 && cp -r throughline-v1 .claude/skills/throughline-v1
+```
+
 ### Claude Code
 
 ```bash
