@@ -69,11 +69,14 @@ trigger, so it adapts to whatever the essay work actually is.
 
 ### Claude Code
 
-```bash
-mkdir -p ~/.claude/skills && cp -r throughline-v1 ~/.claude/skills/throughline-v1
-```
+Same as above: keep `throughline-v1/` and `student-file.md` in the working
+directory and paste the [`INIT.md`](INIT.md) prompt. Subagents are available here, so
+the review council runs as genuinely blind independent readers rather than
+sequential role-play.
 
-Restart Claude Code so it picks up the skill. Subagents are available here, so the review council runs as genuinely blind independent readers rather than sequential role-play.
+You *can* install it to `~/.claude/skills/` instead, but that registers it as a
+triggered skill with a slash command, which is a different tool from the one this
+is trying to be. It then waits to be invoked rather than staying in the room.
 
 ## Usage
 
