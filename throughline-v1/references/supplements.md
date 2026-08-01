@@ -13,6 +13,7 @@ Because supplements argue rather than narrate, the scene-writing instincts in `c
 
 ## Contents
 1. The connection move (the whole game)
+1b. Six moves that make a supplement land
 2. Per-school research protocol
 3. Economy at 250 words
 4. The types, and what each actually rewards
@@ -49,6 +50,48 @@ The institutional half comes from research (§2). The personal half comes from t
 - What did you build that didn't work, and what did that make you wonder?
 
 Those answers are what make the weld specific. Bullet points from an activities list will not.
+
+## 1b. Six moves that make a supplement land
+
+These are the patterns worth reproducing. Each is small, learnable, and does work that generic phrasing cannot.
+
+**1. Contrast and escalate.** Name what the default choice would give you, then name what this specific program gives instead. It converts an assertion of fit into an argument.
+
+> A plain CS degree would teach me to build software. Purdue's AI major in the College of Science takes me further, reaching into cognitive psychology and neuroscience.
+
+Note what carries it: *College of Science*. Where a degree is housed is a real structural fact that changes the coursework, and it is a far better specific than any ranking or reputation claim.
+
+**2. End the weld on an open question, not on a claim of fit.** The weakest version says the lab matches an interest. The strongest says the lab works on the thing the student is currently stuck on, and then states the stuckness as a live question.
+
+> …studies continual learning and forgetting. That work overlaps with questions I keep hitting in my multi-agent system: what should an agent carry forward between runs, what should it drop, and when should something it learned be allowed to change?
+
+The unresolved question is the payload. It proves the interest is active rather than claimed, and it shows the reader a mind mid-problem. Anyone can assert enthusiasm; only this student has this question.
+
+**3. Name the pipeline, not the amenity.** Do not say a school has hackathons and a makerspace. Say what happens to a project as it moves through them.
+
+> BoilerMake gives me a place to prototype quickly, and the Foundry gives those projects somewhere to go afterward.
+
+Two named specifics doing one argument: things I start have somewhere to end up. That is a reason; a list of facilities is not.
+
+**4. Describe interests at the mechanism level.** Not the field, not the topic, but how the thing works.
+
+> …how memory, context, understanding, and adaptation come together from electrical signals propagating through neurons
+
+A student who describes mechanisms is demonstrating the cast of mind the essay is claiming to have, rather than asserting it. "I'm fascinated by AI" is a category. This is a person.
+
+**5. Break density with a flat declarative.** After a dense argumentative paragraph, open the next one with something short and plain.
+
+> West Lafayette was an easy call.
+
+It resets the rhythm, and confidence reads better plain than decorated.
+
+**6. End on how you work, not on what you hope to become.** The generic close projects a future self ("I know I will thrive"). The strong close states an operating principle, ideally one holding a real tension.
+
+> Side projects are where most of my questions become concrete, and I want to keep shipping my own stuff while studying the questions seriously.
+
+It ends on method rather than aspiration, and it names a genuine tension the student intends to hold rather than resolving it into uplift. Note also the plain diction: *my own stuff*, not *my independent technical endeavors*. Do not upgrade that.
+
+**Calibration:** a supplement hitting four of these six is strong. If a draft hits none, it is almost certainly a brochure or a mirror (§6).
 
 ## 2. Per-school research protocol
 
