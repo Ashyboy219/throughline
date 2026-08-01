@@ -77,7 +77,7 @@ Counter-intuitively, the way to a strong essay is often to let the first draft b
 - **Outline before drafting.** A paragraph-level plan — the throughline in one sentence, then what each beat does — is the single highest-leverage step before writing prose. It's far cheaper to fix a broken structure in outline than in polished paragraphs.
 - **Then draft rough.** Explicitly don't craft the perfect opening or the neat ending yet; leave placeholders — `[open in the argument scene]`, `[insight goes here — the real one, not "I learned teamwork"]` — and get the raw material down. Generating and judging at the same time strangles both; separate them. (Write with the door closed; revise with the door open.)
 
-When you draft *for* a student in Mode B, say this out loud: what you're handing them is a scaffold to react to and rewrite in their own mouth, not a finished thing to submit. That framing is both honest and what produces a real essay (see the ghostwriting principle in `SKILL.md`).
+When you draft *for* a student in Mode B, run this discipline internally rather than handing over the rough stage: get the real thing down first, then take it through the global-before-local passes yourself before delivering. What they receive should be revised, not raw.
 
 ## 7. Salvage vs. restart — and how to tell
 

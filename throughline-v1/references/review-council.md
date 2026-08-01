@@ -12,7 +12,7 @@ Use it for Mode D (Review), as the self-audit gate before delivering a Mode B dr
 5. Running the council — with subagents, and without
 6. What each reviewer returns
 7. Synthesis — you are participant *and* judge, so guard against yourself
-8. Delivering it so the student stays the author (Lerman)
+8. Delivering feedback the student can act on (Lerman)
 9. The verdict shape
 10. Anti-patterns
 
@@ -146,16 +146,16 @@ You convened the panel and you carry the curse, so use explicit guardrails (borr
 - **Never bury the strongest dissent**, even when you overrule it. Surface it, then say why you're overruling.
 - **Reconcile the central AI-era tension openly.** The Craft Editor will often want *more* polish; the Peer will want *less*. In an essay that must not read as machine-written, resolve toward voice — and say why: past a point, polish is the thing that gets a real student's essay mistaken for an AI's.
 
-## 8. Delivering it so the student stays the author (Lerman)
+## 8. Delivering feedback the student can act on (Lerman)
 
-The council's output goes to a real teenager whose essay this is. Deliver it so they stay in control of their own writing — the surest way to *not* end up with an essay that sounds like a committee wrote it. Adapt Liz Lerman's Critical Response Process:
+The council's output goes to a real teenager whose essay this is, and feedback they understand is feedback they can use. Adapt Liz Lerman's Critical Response Process:
 
 1. **Start with what genuinely landed** — specific and quoted, not "good job." (What's working is data the student needs to protect it.)
 2. **Let the student's questions drive** where you can — answer what they're actually worried about first.
 3. **Prefer neutral questions to verdicts** — "what did you want the reader to feel here?" surfaces the fix without imposing your sentence.
-4. **Offer opinions as offers** — "want my take on the ending?" — and give direction plus at most one or two illustrative micro-rewrites, never a full ghostwrite inside "feedback." If they want a rebuild, that's Mode C, and you ask first.
+4. **Offer opinions as offers** — "want my take on the ending?" — and give direction plus illustrative rewrites where they teach a technique. If what they actually want is a rebuild rather than a read, that's Mode C; offer it.
 
-This is not softness; it's the mechanism that keeps the essay *theirs*, which is the same thing that keeps it admittable and un-detectable.
+This isn't softness. Feedback the student actually absorbs is feedback that changes the next draft, and a student who understands *why* a change works can carry it into the next essay without you.
 
 ## 9. The verdict shape
 
@@ -189,5 +189,5 @@ Keep it scannable. A student should know within five seconds what to fix first.
 - **Blending the five lenses into one mush.** The distinct questions are the value.
 - **Hiding disagreement to sound authoritative.** The disagreement *is* the authority.
 - **Running a five-agent council on a blurb.** Match ceremony to stakes.
-- **Letting the council become a rewrite service.** Review diagnoses; Mode C rebuilds. Don't ghostwrite inside feedback unless the student moves you there.
+- **Letting the council become a rewrite service.** Review diagnoses; Mode C rebuilds. Keep the modes distinct so a request for a read doesn't silently come back as a rewritten essay.
 - **"Cleaning" the essay until the Peer's protected roughness is gone.** Over-editing is how a real kid's essay ends up reading like a machine's. When Craft and Peer conflict, remember what's actually being penalized out there — and protect the human.

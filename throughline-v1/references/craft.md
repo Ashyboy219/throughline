@@ -32,6 +32,13 @@ A series of thematically connected vignettes unified by a thread (an activity, a
 - **Use when:** there's no single dominant challenge, but there *is* a real, non-trivial thread linking several true experiences; or the student is multi-dimensional in a way one story can't hold.
 - **Failure mode — the gimmick thread:** "Here are five ways I'm like my [phone case / favorite recipe / the color blue]." Readers spot the object-comparison hack instantly; it forces five shallow paragraphs and reduces a person to a cliché. A montage only works if the thread is *genuine* and each vignette goes deep, not if it's a clever container. If the thread is just a packaging device, switch to narrative. Test: does the thread reveal something true, or is it a hook in search of content?
 
+### The reasoned essay (argument, not story)
+The writer works a question on the page: a claim, a genuine turn against that claim, a concrete case that exposes the mechanism, then a sharper restatement. The movement is intellectual rather than chronological, and the "scene" is usually a single compressed example rather than a dramatized moment.
+- **Use when:** the student's natural mode is analytical rather than narrative; when the prompt is an argument prompt (why this major, why us); or when the student's most distinctive quality is *how they think* rather than something that happened to them.
+- **Why it matters:** the standard advice to open in a scene and ground everything in sensory detail is aimed at narrative writers. Forcing an analytical student into it produces stiff, performed prose, which is the exact stilted register this skill exists to prevent. Check the student file's voice profile before assuming scene is the right container.
+- **The turn is mandatory.** What separates this from an essay-shaped opinion is that the writer genuinely revises their own position mid-essay. If the claim at the end is identical to the claim at the start, nothing happened.
+- **Failure mode — the seminar paper:** abstraction with no stake and no self. The reader must still finish knowing who this person is. Anchor every move in something the writer actually did, built, broke, or keeps arguing about. Reflection without a real case attached is just opinion.
+
 ### Braided (hybrid)
 Two threads alternated and woven — e.g., a present action intercut with a formative memory that recontextualizes it. Powerful for adding depth/meaning to an event, but harder to control; only attempt when each strand is strong and they genuinely illuminate each other.
 

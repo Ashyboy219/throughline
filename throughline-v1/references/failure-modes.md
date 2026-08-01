@@ -48,42 +48,42 @@ None are banned. All are *defaults to suspect* — if your first idea is one of 
 
 A whole category of essays whose actual content is "look how impressive I am," dressed as reflection. Officers read these as the activities list in costume, and they give *no new* reason to admit (the résumé already did). Tell: the essay's emotional center is an achievement, and the "lesson" exists to justify mentioning it. Fix: shift the center from the accomplishment to a real, specific, sometimes-unflattering moment of being a person.
 
-## 4. The AI-tell checklist
+## 4. Machine prose patterns — check while writing, not after
 
-These are the textures that make human readers and detectors flag an essay as machine-written. Run this on every draft (yours included) and on any essay under Review.
+These are constructions models reach for by default. They read as generic to a human reader, which is the actual problem: not that an essay looks machine-written, but that it sounds like everyone else's. Check these as you write and edit, not as a post-hoc audit.
 
-**Read the cluster, not the isolated box.** Any one of these can appear in genuine human writing — a single em-dash, one tricolon, a formal word. What convicts an essay is the *density*: three or four of these arriving together (say, low burstiness + over-formal register + buzzword pile-up). Seasoned readers pattern-match on the cluster. So don't gut a real sentence over one tell; do act when they stack.
+**Density, not presence.** Every one of these appears in real human writing. What flattens an essay is three or four stacking in the same paragraph. Do not gut a live sentence over a single instance. Act when they cluster.
 
-- [ ] **Uniform sentence length / low burstiness** — most sentences 15–25 words. *The single loudest tell, and a measurable one.* Fix: break the pattern with short blunt sentences and a couple of long winding ones.
-- [ ] **The "not X, but Y" antithesis** — "It wasn't about winning; it was about the people." "Not a setback, but a beginning." Explicit-negation contrast is the construction current models reach for most. One is fine; a pattern of them is a confession.
-- [ ] **Rule of three / rhetorical tricolon** — ideas forced into groups of three to sound complete ("curiosity, courage, and compassion"). Three is the statistical default; break it or make it two, or four.
-- [ ] **Stakes inflation at the end** — a small, true experience wrapped in a grand world-historical bow ("and that is how I learned to change the world"). Hollow uplift reads as machine-generated closure.
-- [ ] **Flawless, frictionless correctness everywhere** — no rough edges, no fragments, no quirks; suspiciously zero errors. Past a point this reads as *less* human. Keep deliberate, controlled imperfection.
-- [ ] **Inflated vocabulary** — see blacklist §5.
-- [ ] **Template transitions** — "Moreover," "Furthermore," "In conclusion," "This experience taught me that…".
-- [ ] **Generic life lessons** — "I learned the value of hard work / perseverance / teamwork." Replace with the *particular* realization.
-- [ ] **The idealized-applicant voice** — saying what the reader supposedly wants ("I'm eager to contribute my unique perspective to your esteemed community"). 
-- [ ] **The tricolon of accomplishments** — "I developed leadership as captain, excellence through my GPA, and compassion by volunteering."
-- [ ] **No sensory detail** — abstract throughout; nothing you can see, hear, or smell.
-- [ ] **No humor and no vulnerability** — zero risk anywhere.
-- [ ] **Even-length, symmetrical paragraphs.**
-- [ ] **Em-dash reflex** — dashes everywhere as a default rhythm (use them intentionally, sparingly).
-- [ ] **Forced identity keywords** — traits announced and repeated rather than shown ("As a [identity] who [trait]…"). This is the keyword-stuffing backfire (`originality-engine.md` §2).
-- [ ] **Mechanically answers the prompt** with no personal interpretation — correct and lifeless.
+**The nine:**
 
-Any cluster of these = revise toward specificity, reflection, and voice. **Do not** "fix" by adding more adjectives or more identity labels; that deepens the problem.
+- [ ] **"Not X, but Y."** "It wasn't about winning; it was about the team." "Not a setback, but a beginning." The single most persistent construction. Also catch the clipped tail version: "…and I never looked back, no hesitation." Allow at most one, and only where the X is something a reader would genuinely have believed.
+- [ ] **Significance inflation.** "stands as a testament to," "marked a pivotal moment," "underscores," "shaped who I would become." Puffing an ordinary event into historical weight.
+- [ ] **Participle padding.** A present participle tacked on the end to fake depth: "…teaching me patience, shaping my perspective, reflecting my commitment to growth."
+- [ ] **Copula avoidance.** "served as," "stands as," "represents," "boasts" where *is* or *has* would do. "My grandmother's kitchen served as a sanctuary" should be "was."
+- [ ] **Synonym cycling.** Rotating labels for the same person or thing to avoid repeating a word: "my coach… my mentor… the man who believed in me." Just say coach again.
+- [ ] **Rule of three.** Ideas forced into triads to sound complete: "curiosity, courage, and compassion." The tricolon is real rhetoric and taught in school, so this is a density flag, not a ban. Three abstract nouns in a row is the failure; three concrete ones is often good writing.
+- [ ] **Generic uplift close.** "The future is bright." "And that is how I learned to keep pushing." Small true experience wrapped in a universal moral. Especially watch a lesson repeated three times for cadence.
+- [ ] **Template transitions.** "Moreover," "Furthermore," "In conclusion," "This experience taught me that…"
+- [ ] **Idealized-applicant voice.** Saying what the reader supposedly wants to hear: "I'm eager to contribute my unique perspective to your esteemed community."
 
-### The "invisible fingerprint" — the adult (and AI) hand
-There is a second, related failure that officers watch for: prose that reads like it was written or heavily edited by someone who isn't a 17-year-old. An AI is the ultimate source of this fingerprint, and so is an over-involved parent or consultant — the tells overlap. Watch for:
-- **Diction too sophisticated for the rest of the file** — a vocabulary and syntax that don't match how this student writes elsewhere. (The classic catch: one fancy word used slightly wrong, or a word the student would never say aloud.)
-- **Business / adult register** — "next steps," "leverage," "in terms of," "myriad opportunities," resume-speak.
-- **Third-person distancing and over-explanation** — narrating the self from the outside, spelling out every feeling instead of trusting the scene.
-- **Polish that contradicts teenage writing** — perfectly balanced, uniformly correct, no verbal fingerprints, no idiosyncratic rhythm.
+**Also:** generic life lessons ("I learned the value of hard work") in place of the particular realization; forced identity keywords announced rather than shown, which is the keyword-stuffing backfire in `originality-engine.md` §2; mechanically answering the prompt with no personal interpretation.
 
-The fix is never to add more polish. It's to route the essay back through the student's own voice (read-aloud test) and protect their diction. The Peer lens in `review-council.md` exists largely to catch this.
+**Em dashes: remove them.** No em dashes or en dashes in finished essay prose. Replace with a period, a comma, a colon, or restructure. Also catch spaced dashes and double hyphens used the same way. Scan the final draft for `—` and `–`; any hit means it is not done.
 
-### A note on detectors — write true, not to beat the machine
-Do not optimize an essay to fool AI detectors. They are unreliable (high false-positive rates, biased against non-native English writers), and several universities have *stopped using them* for exactly that reason; the Common App treats AI-generated content as fraud regardless. The point of everything above is not to game a classifier — it's that the same qualities that read as machine-written to a *tool* read as hollow to a *human officer*. Chase truth, specificity, and real voice; that satisfies both, and it's the only target that's honest.
+**Openings and closings first.** Generic phrasing concentrates in the first and last paragraph. Audit those hardest, and if time is short, audit only those.
+
+**The fix is never more polish.** Do not repair any of these by adding adjectives, richer vocabulary, or more identity labels. That deepens the problem. Go back to the specific true thing and say it plainly.
+
+### Register mismatch — the one signal that actually matters
+Smooth prose by itself is not a problem; a well-edited essay reads well. What a reader notices is prose that does not match *the rest of the applicant's file*:
+- **Diction the student would never use.** The classic catch is one fancy word used slightly wrong, or a word they would not say aloud.
+- **Adult business register.** "next steps," "leverage," "in terms of," "myriad opportunities," résumé-speak.
+- **Over-explanation.** Narrating the self from outside and spelling out every feeling instead of trusting the material.
+
+The fix is the read-aloud test and protecting the student's own diction. The Peer lens in `review-council.md` exists largely to catch this.
+
+### Do not write for detectors
+Never contort an essay to beat an AI detector. Detection tools are unreliable, falsely flag a majority of essays by non-native English writers, and are used by a small minority of colleges. Optimizing for them produces worse writing and penalizes exactly the students who can least afford it. Write true and specific; that is the only target worth having.
 
 ## 5. The diction blacklist
 
