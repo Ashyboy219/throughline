@@ -48,6 +48,8 @@ throughline-v1.skill                  # the same package, pre-zipped for upload
 
 Upload `throughline-v1.skill` as a skill, then work in a folder. The skill creates and maintains `student-file.md` there, so keep the same folder across sessions — that file is the whole point.
 
+Once you have a student file, [`INIT.md`](INIT.md) has a master prompt to paste at the start of each session. It loads the file, restates the rules that must survive, and makes the model report the outstanding work before it starts drafting.
+
 To rebuild the package after editing:
 
 ```bash
