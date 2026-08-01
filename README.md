@@ -56,19 +56,16 @@ To rebuild the package after editing:
 rm -f throughline-v1.skill && zip -rq throughline-v1.skill throughline-v1 -x ".*" -x "**/.DS_Store"
 ```
 
-### Point a workspace at this folder
+### Point a workspace at a folder
 
-If your client asks for a project or folder rather than a skill file, add this
-repo directly. A copy of the skill lives at `.claude/skills/throughline-v1/`, which
-is the standard project-scoped location, and `student-file.md` and `drafts/` are
-already here.
+If your client asks for a project or folder rather than a skill file, upload
+`throughline-v1/` and `student-file.md` into the session's folder and paste the
+prompt from [`INIT.md`](INIT.md). The model reads `SKILL.md` and follows it from
+there, opening `references/` as the work calls for them.
 
-That copy is gitignored so `throughline-v1/` stays the single source of truth.
-Re-sync it after editing the skill:
-
-```bash
-rm -rf .claude/skills/throughline-v1 && cp -r throughline-v1 .claude/skills/throughline-v1
-```
+Nothing is registered and nothing is installed. That is deliberate. The harness
+is a set of instructions you hand the model for a session, not a command you
+trigger, so it adapts to whatever the essay work actually is.
 
 ### Claude Code
 
