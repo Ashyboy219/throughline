@@ -69,9 +69,11 @@ The unresolved question is the payload. It proves the interest is active rather 
 
 **3. Name the pipeline, not the amenity.** Do not say a school has hackathons and a makerspace. Say what happens to a project as it moves through them.
 
-> BoilerMake gives me a place to prototype quickly, and the Foundry gives those projects somewhere to go afterward.
+> BoilerMake gives me a place to prototype quickly, and the Anvil, a student-run startup hub, gives those projects somewhere to go afterward.
 
 Two named specifics doing one argument: things I start have somewhere to end up. That is a reason; a list of facilities is not.
+
+The appositive is load-bearing. *Student-run* is what makes the second half true for an undergraduate; a commercialization office that exists mainly for faculty patents is not somewhere a sophomore's side project goes. Verify who an organization is actually for, not just that it exists.
 
 **4. Describe interests at the mechanism level.** Not the field, not the topic, but how the thing works.
 
@@ -111,6 +113,7 @@ This is where a harness beats a human counselor outright. No advisor deep-resear
 - Could the student have found it on the homepage in thirty seconds? Too shallow.
 - Does it appear in every other applicant's essay about this school? Too obvious.
 - Does it connect to something the student has actually done? Keep it.
+- Is it actually open to an undergraduate? Many named centers, institutes, and accelerators serve faculty, graduate students, or licensed IP. Claiming one as a reason to attend proves the opposite of what it was meant to prove.
 
 **Record what you find in the student file under that school**, including what you rejected and why. The next supplement for that school reuses the research instead of redoing it.
 
@@ -158,7 +161,7 @@ The reader sees the whole file. Repetition wastes slots and makes the applicant 
 - **The mirror.** Facts about the student with no connection to the school. Test: cross out the school's name.
 - **Prestige as reason.** "Your world-renowned faculty and vibrant community."
 - **The name-drop with no weld.** Listing three professors without saying what any of them has to do with the student.
-- **Unverified specifics.** A professor who left, a program that was renamed, a lab that closed. Worse than generic. Search, don't recall.
+- **Unverified specifics.** A professor who left, a program that was renamed, a lab that closed. Worse than generic. Search, don't recall. Entrepreneurship and innovation offices are the worst offenders here because they rebrand and consolidate every few years, so a name that was right two cycles ago may now point at a different organization with a different mission.
 - **Recycling a why-us across schools** with the proper nouns swapped.
 - **Spending a 250-word budget on backstory** that a personal statement already covers.
 - **Announcing fit** instead of demonstrating it. "I would thrive here" is not evidence.
