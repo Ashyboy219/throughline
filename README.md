@@ -1,21 +1,26 @@
 # Throughline
 
-A **Claude Code / Claude skill** that turns Claude into an expert college essay partner — one that drafts, rebuilds, brainstorms, and critiques admissions essays the way the best private counselors do: by working backward from what a tired admissions officer actually experiences when reading, and forward from the one true, specific human writing the essay.
+A **Claude skill** that turns Claude into an expert college essay partner, specialized in the work that actually remains once a personal statement is locked: the eight to fifteen **supplements** — why this major, why us, community, activity expansions — plus drafting, rebuilding, and honest review of any application essay.
 
-Once installed, you activate it with a slash command — `/essay` or `/throughline` — and it handles four modes:
+It works backward from what a tired admissions officer actually experiences when reading, and forward from the one specific person writing.
 
-- **Brainstorm** — surface a genuinely original topic (not the first cliché idea)
-- **Draft** — write a full essay from your real notes/material
-- **Revise** — take a weak or rough draft and rebuild it without erasing your voice
+## Modes
+
+- **Supplement** — the default. Researches the school for real, then welds verified institutional specifics to your actual work
+- **Brainstorm** — surface a genuinely original topic, not the first cliché one
+- **Draft** — write a full essay from your real material
+- **Revise** — rebuild a weak draft without erasing your voice
 - **Review** — an honest, specific read like a seasoned admissions reader would give
+
+There is no slash command. It engages when you're doing real essay work and stays out of the way otherwise.
 
 ### What makes it different from a one-shot generator
 
-A great essay never comes from one person writing once. It comes from three things a single AI conversation can't do on its own — **forgetting** (a reader who doesn't already know what you *meant*), **waiting** (rewriting over many drafts with distance between them), and **being someone else** (a counselor, a teacher, a peer, and a committee each catching a different kind of flaw). Throughline manufactures those deliberately:
-
-- **A review council, not one voice.** Instead of a single critique, it convenes a panel of independent readers — a tired admissions officer, a craft editor, a peer who knows your voice, a skeptical cold reader, and a devil's advocate — each reading *only the essay* (as fresh subagents where the tooling allows), then surfaces where they agree and where they disagree. Independent, blind reads are how it recovers the fresh eyes a model loses the moment it starts helping you.
-- **An iterative process, not a single pass.** It fixes the biggest things before the smallest (structure before sentences), works across a descent of drafts, and manufactures the "distance" a human gets by leaving a draft in a drawer.
-- **It coaches; it doesn't ghostwrite.** It builds from *your* real material and protects *your* voice — which is both the ethical line most admissions offices now draw and the thing that keeps an essay from reading as machine-written.
+- **A persistent student file.** It builds `student-file.md` in your working folder from an interview, not a questionnaire: your real material, a voice profile, what your personal statement already covers, and per-school research. Every later session is better because that file exists. This is the thing a great counselor has and a fresh chat doesn't — memory of you.
+- **Real per-school research, never recall.** Faculty, labs, program structure, and building culture get searched and verified rather than remembered. A wrong professor name proves you didn't look.
+- **A review council, not one voice.** A panel of differentiated readers — admissions officer, craft editor, peer, skeptic, contrarian — each reading only the essay, then surfacing where they agree and where they split. Blind, independent reads recover the fresh eyes a model loses the moment it starts helping you.
+- **An iterative process.** Biggest things before smallest, structure before sentences, across a descent of drafts.
+- **It builds from your real material.** Everything grows out of your actual life and voice, never invented biography, which is also what keeps an essay from reading as generic.
 
 ## What's in this repo
 
@@ -23,69 +28,61 @@ A great essay never comes from one person writing once. It comes from three thin
 throughline-v1/
 ├── SKILL.md                          # the skill definition Claude reads
 └── references/
+    ├── supplements.md                # the connection move, per-school research, 250-word craft
+    ├── intake.md                     # how to build and maintain the student file
     ├── admissions-psychology.md      # how officers actually read
     ├── craft.md                      # voice, structure, openings, endings
-    ├── originality-engine.md         # anti-cliché / anti-"AI voice" protocol
-    ├── failure-modes.md              # tired essay types + AI-tell checklist
-    ├── review-rubric.md              # the feedback rubric for Mode D
-    └── exemplars.md                  # how to use real published essays for calibration
+    ├── originality-engine.md         # anti-cliché / anti-generic protocol
+    ├── failure-modes.md              # tired essay types + machine prose patterns
+    ├── review-council.md             # the multi-reader council + blind cold-read
+    ├── revision-process.md           # global-before-local, the draft descent
+    ├── review-rubric.md              # the seasoned-reader rubric
+    └── exemplars.md                  # using real published essays for calibration
 
-throughline-v1.skill                  # the same package, pre-zipped for easy install
+throughline-v1.skill                  # the same package, pre-zipped for upload
 ```
 
 ## Setup
 
-### Option A — Claude Code (recommended)
+### Upload (Cowork, claude.ai)
 
-Skills live in a `skills/` folder that Claude Code reads on startup — either per-project (`.claude/skills/`) or globally for all projects (`~/.claude/skills/`).
+Upload `throughline-v1.skill` as a skill, then work in a folder. The skill creates and maintains `student-file.md` there, so keep the same folder across sessions — that file is the whole point.
 
-```bash
-# 1. Clone the repo
-git clone https://github.com/Ashyboy219/throughline.git
-cd throughline
-
-# 2. Install globally (available in every project)
-mkdir -p ~/.claude/skills
-cp -r throughline-v1 ~/.claude/skills/throughline-v1
-
-# — OR install into just one project —
-mkdir -p /path/to/your/project/.claude/skills
-cp -r throughline-v1 /path/to/your/project/.claude/skills/throughline-v1
-```
-
-Restart Claude Code (or start a new session) so it picks up the skill. Then in any conversation:
-
-```
-/essay I need help brainstorming a topic for my Common App essay
-```
-
-### Option B — claude.ai (Skills feature)
-
-1. Download `throughline-v1.skill` from this repo (or clone the repo and zip the `throughline-v1/` folder yourself — it's a standard zip archive, `.skill` is just the extension).
-2. In claude.ai, go to **Settings → Capabilities → Skills** and upload the `.skill` file.
-3. In any chat, type `/essay` or `/throughline` followed by your request.
-
-### For agents / automated setups
-
-The whole thing is two files worth of content in a fixed shape Claude Code expects:
+To rebuild the package after editing:
 
 ```bash
-git clone https://github.com/Ashyboy219/throughline.git
-mkdir -p ~/.claude/skills
-cp -r throughline/throughline-v1 ~/.claude/skills/throughline-v1
+rm -f throughline-v1.skill && zip -rq throughline-v1.skill throughline-v1 -x ".*" -x "**/.DS_Store"
 ```
 
-No build step, no dependencies, no config — it's plain markdown. Nothing else needs to change; the skill self-activates only when a user message contains `/essay` or `/throughline`, so it's safe to install alongside any other skills.
+### Claude Code
 
-## Usage examples
+```bash
+mkdir -p ~/.claude/skills && cp -r throughline-v1 ~/.claude/skills/throughline-v1
+```
+
+Restart Claude Code so it picks up the skill. Subagents are available here, so the review council runs as genuinely blind independent readers rather than sequential role-play.
+
+## Usage
+
+Just describe the work:
 
 ```
-/essay I have no idea what to write about, here's my activities list: [...]
-/essay here's my draft, be honest with me: [paste essay]
-/essay write me a full personal statement from these notes: [...]
-/throughline review this supplement for Why Stanford, 250 words: [...]
+Purdue supplement, 250 words: "Briefly discuss your reasons for choosing your
+major and your interest in studying at this campus location." [paste your draft]
 ```
+```
+I need to write the Why Michigan supplement, 300 words. Research it first.
+```
+```
+Read this honestly, it's my Common App essay. [paste]
+```
+
+First substantial session, it'll run an intake to build your student file. That takes a while and is worth it.
+
+## Note
+
+`student-file.md` and `drafts/` are gitignored. Your material stays local.
 
 ## License
 
-Open source — use it, fork it, adapt it for your own essay-writing tools.
+Open source — use it, fork it, adapt it.

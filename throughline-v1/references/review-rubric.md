@@ -2,7 +2,7 @@
 
 For Mode D (Review), and as the self-audit for Draft and Revise. The user wants the read of someone who has seen thousands of essays — which means: fast gestalt first, highest-leverage diagnosis before line-edits, honest but kind, and *their voice protected*. A cheerleader is useless; a grammar bot is nearly useless; a tasteful, direct reader is gold.
 
-> **This rubric is the shared standard the council reads against.** In Mode D, run the review as a **council of independent readers** (`references/review-council.md`) rather than one voice — the rubric below is the common yardstick they all use, with each lens owning the rows it's built for (the Admissions Officer owns rows 1–2, the Craft Editor owns 4–6 and 8–9, the Skeptic owns 3–4 and 7, and so on). The mindset and the delivery guidance here apply whether you run the full council or, for a small instrument, a single seasoned-reader pass.
+> **This rubric is the shared standard the council reads against.** In Mode D, run the review as a **council of independent readers** (`references/review-council.md`) rather than one voice — the rubric below is the common yardstick they all use, with each lens owning the rows it's built for (the Admissions Officer owns rows 1–2, the Peer owns row 3, the Craft Editor owns 5–6 and 8–9, the Skeptic owns 4 and 7, the Contrarian owns the humblebrag and wrong-protagonist failures behind rows 1 and 3). The mindset and the delivery guidance here apply whether you run the full council or, for a small instrument, a single seasoned-reader pass.
 
 ## The mindset
 
