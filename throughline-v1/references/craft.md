@@ -84,10 +84,10 @@ Land on the **insight**, not a moral. The ending should feel earned by what came
 ## 7. Voice, mechanically
 
 Voice isn't mystical; it's a set of choices you can engineer (full protocol in `originality-engine.md`):
-- **Burstiness:** vary sentence length deliberately. Real writing mixes long, winding sentences with short, blunt ones. Uniform sentence length is the loudest AI tell.
+- **Sentence length follows the thought.** An even, mid-length cadence across a whole essay is one of the loudest machine tells, so it has to go. But the fix is not chopping sentences to manufacture variance, which produces prose that lurches. Long sentences carry a thought that is still unfolding; short ones land a thought that has arrived. Write the thinking accurately and the variance comes free. Diagnostic: read aloud, and if three sentences in a row take the same breath, one of them is wrong.
 - **Diction:** plain and precise over inflated. Cut "utilize/myriad/plethora/tapestry/delve/testament to." If the student wouldn't say the word aloud, don't write it.
-- **One controlled risk:** a small joke, a vulnerable admission, a self-correction mid-thought ("—no, that's not quite it—"). Risk signals a human present.
-- **Punctuation as breath:** dashes and fragments are fine *in moderation* to capture how this person thinks. (But em-dash overuse is itself an AI tell — use intentionally, not reflexively.)
+- **One controlled risk:** a small joke, a vulnerable admission, a self-correction mid-thought ("No, that's not quite it."). Risk signals a human present.
+- **Punctuation as breath:** fragments and parentheticals are fine *in moderation* to capture how this person thinks. Dashes are not: see the hard rule in `failure-modes.md` §4. Use commas, colons, periods, or restructure.
 
 ## 8. Economy and the line edit
 

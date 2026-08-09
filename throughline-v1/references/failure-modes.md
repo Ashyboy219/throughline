@@ -6,7 +6,7 @@ Use in Draft self-audit, Revise diagnosis, and Review. Two families: *content* c
 1. Bauld's tired types (and how to make a "tired" topic fresh)
 2. Modern content clichés
 3. The structural humblebrag
-4. The AI-tell checklist (+ the "invisible fingerprint"; and why not to write for detectors)
+4. Machine prose patterns: the nine, theme coherence, register mismatch
 5. The diction blacklist
 6. Reframing, not banning
 
@@ -50,13 +50,27 @@ A whole category of essays whose actual content is "look how impressive I am," d
 
 ## 4. Machine prose patterns — check while writing, not after
 
-These are constructions models reach for by default. They read as generic to a human reader, which is the actual problem: not that an essay looks machine-written, but that it sounds like everyone else's. Check these as you write and edit, not as a post-hoc audit.
+These are constructions models reach for by default. Two costs, and they compound. The prose announces itself as machine-assembled to any reader who has seen a lot of it, and it reads as generic to every reader regardless. Both are fatal in a pile of forty essays. Remove them. Check as you write and edit, not only as a post-hoc audit, because a construction caught at the sentence stage costs nothing and one caught at the polish stage takes the paragraph with it.
 
 **Density, not presence.** Every one of these appears in real human writing. What flattens an essay is three or four stacking in the same paragraph. Do not gut a live sentence over a single instance. Act when they cluster.
 
 **The nine:**
 
-- [ ] **"Not X, but Y."** "It wasn't about winning; it was about the team." "Not a setback, but a beginning." The single most persistent construction. Also catch the clipped tail version: "…and I never looked back, no hesitation." Allow at most one, and only where the X is something a reader would genuinely have believed.
+- [ ] **"Not X, but Y." The loudest one. Audit for it first and separately.** This construction survives every other edit because it feels like insight while it is happening. It is not one pattern but a family, and models reach for all of them:
+  - Plain: "Not a setback, but a beginning."
+  - Semicolon: "It wasn't about winning; it was about the team."
+  - Two-sentence: "That wasn't stubbornness. That was fear."
+  - Escalating: "This isn't just a hobby. It's how I think."
+  - Comparative: "Less a decision than a reflex."
+  - Question-answer: "Was I ready? No. But I went anyway."
+  - Triple: "Not talent. Not luck. Preparation."
+  - Clipped tail negation: "…and I never looked back, no hesitation." "The plan was simple, no backup."
+
+  **Why it fails.** It invents a belief the reader never held so the real point can arrive as a reversal. When nobody would have thought X, the sentence is staging a rescue from an argument nobody made, and a reader feels the manipulation even when they can't name it.
+
+  **The fix.** Delete the negated half and check whether the sentence still says something. Usually it says it better: "That was fear." If the false belief was genuinely the reader's, you have to *earn* it earlier in the essay by showing the expectation, not assert it in the same breath you overturn it.
+
+  **Budget: one per essay, maximum, and only the earned kind.** Two is a signature. Three is a confession. In a 250-word supplement the budget is zero.
 - [ ] **Significance inflation.** "stands as a testament to," "marked a pivotal moment," "underscores," "shaped who I would become." Puffing an ordinary event into historical weight.
 - [ ] **Participle padding.** A present participle tacked on the end to fake depth: "…teaching me patience, shaping my perspective, reflecting my commitment to growth."
 - [ ] **Copula avoidance.** "served as," "stands as," "represents," "boasts" where *is* or *has* would do. "My grandmother's kitchen served as a sanctuary" should be "was."
@@ -71,6 +85,18 @@ These are constructions models reach for by default. They read as generic to a h
 **Em dashes: remove them.** No em dashes or en dashes in finished essay prose. Replace with a period, a comma, a colon, or restructure. Also catch spaced dashes and double hyphens used the same way. Scan the final draft for `—` and `–`; any hit means it is not done.
 
 **Openings and closings first.** Generic phrasing concentrates in the first and last paragraph. Audit those hardest, and if time is short, audit only those.
+
+### Theme coherence — one claim, developed
+
+A machine-assembled essay is usually not wrong sentence by sentence. It drifts. It raises an idea, sets it down, raises a second, and closes on a third that gathers all of them into something agreeable. Every paragraph is competent and the essay is about nothing in particular. This reads as assembled rather than written, and it is the structural version of the same failure the nine cover at the sentence level.
+
+**Three tests, in order:**
+
+- [ ] **The one-sentence test.** State the essay's claim in a single sentence with no *and* in it. If you need *and*, the essay is carrying two essays and neither gets developed.
+- [ ] **The shuffle test.** Can the body paragraphs be reordered without loss? If yes, they sit side by side rather than building, which means the structure came from the prompt's categories rather than from the thinking. Rebuild so each paragraph exists *because of* the one before it.
+- [ ] **The connective test.** Read the joints. If *and then* fits between two paragraphs, rewrite until *but* or *therefore* fits. Sequence is not development.
+
+**Watch especially:** prompts with a built-in taxonomy ("in and out of the classroom," "academically and personally"). Answering in the order the question was asked produces paragraphs that pass none of the three tests, because the structure carries no information about the writer. Address every part of the prompt without letting its categories become your outline, and never open a paragraph with the prompt's own label.
 
 **The fix is never more polish.** Do not repair any of these by adding adjectives, richer vocabulary, or more identity labels. That deepens the problem. Go back to the specific true thing and say it plainly.
 
