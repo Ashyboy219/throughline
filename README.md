@@ -59,7 +59,7 @@ rm -f throughline-v1.skill && zip -rq throughline-v1.skill throughline-v1 -x ".*
 ### Point a workspace at a folder
 
 If your client asks for a project or folder rather than a skill file, upload
-`throughline-v1/` and `student-file.md` into the session's folder and paste the
+`throughline-v1/` (and `student-file.md`, once you have one) into the session's folder and paste the
 prompt from [`INIT.md`](INIT.md). The model reads `SKILL.md` and follows it from
 there, opening `references/` as the work calls for them.
 
@@ -69,7 +69,7 @@ trigger, so it adapts to whatever the essay work actually is.
 
 ### Claude Code
 
-Same as above: keep `throughline-v1/` and `student-file.md` in the working
+Same as above: keep `throughline-v1/` (and `student-file.md`, once it exists) in the working
 directory and paste the [`INIT.md`](INIT.md) prompt. Subagents are available here, so
 the review council runs as genuinely blind independent readers rather than
 sequential role-play.
@@ -83,7 +83,7 @@ is trying to be. It then waits to be invoked rather than staying in the room.
 Just describe the work:
 
 ```
-Purdue supplement, 250 words: "Briefly discuss your reasons for choosing your
+Wisconsin supplement, 250 words: "Briefly discuss your reasons for choosing your
 major and your interest in studying at this campus location." [paste your draft]
 ```
 ```

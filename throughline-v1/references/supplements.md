@@ -32,11 +32,11 @@ Every strong why-major and why-us essay does one thing repeatedly: it welds **a 
 
 **The shape:** `[named specific at this school] + [what it connects to in my real work] + [the question that connection opens]`
 
-Worked example, from a real draft:
+Worked example (all names in this file's examples are invented composites; in a real essay every proper noun must be real and verified):
 
-> Kaushik Roy's Nanoelectronics Research Laboratory studies continual learning and forgetting. That work overlaps with questions I keep hitting in my multi-agent system: what should an agent carry forward between runs, what should it drop, and when should something it learned be allowed to change?
+> Professor Okafor's Benthic Robotics Lab studies manipulation in low-visibility water. That work overlaps with problems I keep hitting in the ROV I built with my cousin: when the claw misses, I still can't tell whether the fix belongs in the sensors, the controller, or the claw itself.
 
-That works because the lab is real, the project is real, and the question is genuinely open for the writer. The reader learns the school has been researched *and* learns what kind of mind is doing the researching, in one move.
+That works when the lab is real, the project is real, and the question is genuinely open for the writer. The reader learns the school has been researched *and* learns what kind of mind is doing the researching, in one move.
 
 **Diagnostic for any sentence in a supplement:** cross out the school's name. If the sentence still makes sense, it is not doing the job. Cross out the student instead. If it still makes sense, it is a brochure.
 
@@ -57,19 +57,19 @@ These are the patterns worth reproducing. Each is small, learnable, and does wor
 
 **1. Contrast and escalate.** Name what the default choice would give you, then name what this specific program gives instead. It converts an assertion of fit into an argument.
 
-> A plain CS degree would teach me to build software. Purdue's AI major in the College of Science takes me further, reaching into cognitive psychology and neuroscience.
+> A plain mechanical engineering degree would teach me to build machines. Calder's ocean engineering major lives in the College of Earth and Ocean Sciences, which pushes the same machines into currents, salt, and living systems.
 
-Note what carries it: *College of Science*. Where a degree is housed is a real structural fact that changes the coursework, and it is a far better specific than any ranking or reputation claim.
+Note what carries it: *College of Earth and Ocean Sciences*. Where a degree is housed is a real structural fact that changes the coursework, and it is a far better specific than any ranking or reputation claim.
 
 **2. End the weld on an open question, not on a claim of fit.** The weakest version says the lab matches an interest. The strongest says the lab works on the thing the student is currently stuck on, and then states the stuckness as a live question.
 
-> …studies continual learning and forgetting. That work overlaps with questions I keep hitting in my multi-agent system: what should an agent carry forward between runs, what should it drop, and when should something it learned be allowed to change?
+> …studies manipulation in low-visibility water. That work overlaps with problems I keep hitting in my ROV: when the claw misses, is the failure in sensing, in control, or in the claw's own design? I still can't split those apart.
 
 The unresolved question is the payload. It proves the interest is active rather than claimed, and it shows the reader a mind mid-problem. Anyone can assert enthusiasm; only this student has this question.
 
 **3. Name the pipeline, not the amenity.** Do not say a school has hackathons and a makerspace. Say what happens to a project as it moves through them.
 
-> BoilerMake gives me a place to prototype quickly, and the Anvil, a student-run startup hub, gives those projects somewhere to go afterward.
+> SaltLine, the build-weekend, gives me a place to prototype quickly, and the Boatyard, a student-run project space, gives those projects somewhere to go afterward.
 
 Two named specifics doing one argument: things I start have somewhere to end up. That is a reason; a list of facilities is not.
 
@@ -77,21 +77,21 @@ The appositive is load-bearing. *Student-run* is what makes the second half true
 
 **4. Describe interests at the mechanism level.** Not the field, not the topic, but how the thing works.
 
-> …how memory, context, understanding, and adaptation come together from electrical signals propagating through neurons
+> …how a mussel bed holds a coastline together: thousands of individually weak threads arranged into something storms lose to
 
 A student who describes mechanisms is demonstrating the cast of mind the essay is claiming to have, rather than asserting it. "I'm fascinated by AI" is a category. This is a person.
 
 **5. Break density with a flat declarative.** After a dense argumentative paragraph, open the next one with something short and plain.
 
-> West Lafayette was an easy call.
+> The coast was an easy call.
 
 It resets the rhythm, and confidence reads better plain than decorated.
 
 **6. End on how you work, not on what you hope to become.** The generic close projects a future self ("I know I will thrive"). The strong close states an operating principle, ideally one holding a real tension.
 
-> Side projects are where most of my questions become concrete, and I want to keep shipping my own stuff while studying the questions seriously.
+> Side projects are where most of my questions become concrete, and I want to keep building my own junk while studying the questions seriously.
 
-It ends on method rather than aspiration, and it names a genuine tension the student intends to hold rather than resolving it into uplift. Note also the plain diction: *my own stuff*, not *my independent technical endeavors*. Do not upgrade that.
+It ends on method rather than aspiration, and it names a genuine tension the student intends to hold rather than resolving it into uplift. Note also the plain diction: *my own junk*, not *my independent technical endeavors*. Do not upgrade that.
 
 **Calibration:** a supplement hitting four of these six is strong. If a draft hits none, it is almost certainly a brochure or a mirror (§6).
 
@@ -127,7 +127,7 @@ Different physics from 650. Roughly: 15–25 words go to framing, and everything
 - **No summary conclusion.** At this length a closing that restates the essay costs a full weld. End on the last real thing.
 - **One idea.** A 250-word essay that argues two things argues neither.
 - **Cut every sentence that only sets up another sentence.** At this length, setup is the enemy.
-- **Named nouns beat adjectives.** "BoilerMake" carries more than "vibrant maker community."
+- **Named nouns beat adjectives.** "SaltLine" carries more than "vibrant maker community."
 - **Contractions and plain syntax.** Compression should read as speed, not as formality.
 
 **Word-count discipline:** write long, then cut to the limit by deleting whole sentences rather than trimming words out of every sentence. Trimming uniformly produces flat, even prose. Deleting whole sentences keeps the rhythm alive.
@@ -150,7 +150,7 @@ Different physics from 650. Roughly: 15–25 words go to framing, and everything
 
 The reader sees the whole file. Repetition wastes slots and makes the applicant look thinner than they are.
 
-- Read the personal statement summary in the student file **before drafting any supplement.** If the PS is about the wrestling match, the supplements should not be.
+- Read the personal statement summary in the student file **before drafting any supplement.** If the PS is about the injury comeback, the supplements should not be.
 - Keep a running ledger in the student file: for each finished essay, one line on what it covers and what it reveals.
 - Each essay should add a *new* reason to admit, or a new facet of the same one. If a supplement reveals exactly what another already revealed, change it.
 - Cross-school reuse of a why-major is fine and normal. Cross-school reuse of a why-*us* is the most-detected failure in the entire application. The welds must be rebuilt per school.
