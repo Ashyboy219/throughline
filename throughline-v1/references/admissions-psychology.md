@@ -12,7 +12,6 @@ This is the foundation under every mode. Most essay advice is downstream of thes
 7. Topic novelty: aim for 7–8, not 10
 8. Fit, and supplement strategy
 9. The cohesive application
-10. The AI-era reader
 
 ---
 
@@ -69,7 +68,7 @@ What kills it:
 
 ## 6. Voice and the 17-year-old test
 
-Officers explicitly value essays that "sound like a 17-year-old wrote it." This is now doubly true: a flat, over-polished, uniformly-correct voice is the leading signal both human readers and detectors use to suspect AI. The aim is not impressive; the aim is *unmistakably this person*. Practical proxy: if the student read it aloud to a friend, would the friend say "yeah, that sounds like you"? If not, it's not done. (See `originality-engine.md` for how to manufacture real voice.)
+Officers explicitly value essays that "sound like a 17-year-old wrote it." The aim is not impressive; the aim is *unmistakably this person*. Practical proxy: if the student read it aloud to a friend, would the friend say "yeah, that sounds like you"? If not, it's not done. (See `originality-engine.md` for how to manufacture real voice.)
 
 ## 7. Topic novelty: aim for 7–8, not 10
 
@@ -89,9 +88,3 @@ Each supplement is a different instrument — orient to its prompt and length be
 
 The essay doesn't stand alone; it's one instrument in an ensemble. The strongest applications cohere into a clear story across activities, recommendations, and essays — the officer should be able to pick up consistent themes and strengths. When you know the rest of the file, make the essay *complement* it (reveal what the résumé can't), not repeat it. The essay's highest use is to supply the texture and motive behind the facts listed elsewhere.
 
-## 10. The AI-era reader
-
-The officer reading in 2024 and after brings a new reflex: a sizable share of essays are now partly or wholly machine-written, and readers have gotten fast at sensing it. Two facts shape how this should change your work:
-
-- **AI-sounding prose is now actively penalized, not neutral.** Surveys of admissions officers find most view generative-AI in essays unfavorably, and the flat, over-correct, buzzword-heavy voice is precisely what triggers suspicion (and, fairly or not, a lower read). The essay's authenticity is now part of what's being judged. This raises the stakes on everything in `originality-engine.md` and `failure-modes.md`: real voice isn't just *better*, it's *protective*.
-- **School policies vary, so check the specific one when it matters.** Institutions differ widely on what AI assistance they permit in the application essay, and a few state a position explicitly. When the student names target schools, that's worth knowing about those schools rather than assuming a single universal rule.
